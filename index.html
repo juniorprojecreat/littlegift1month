@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Pink Neon Mensive</title>
+    <link rel="stylesheet" href="styles.css?v=2" />
+  </head>
+  <body>
+    <canvas id="rainCanvas" aria-hidden="true"></canvas>
+
+    <main class="app">
+      <section class="screen landing active" id="landing" data-screen>
+        <div class="glow-ring" aria-hidden="true"></div>
+        <button class="baby-button" id="startButton" type="button">tap here baby</button>
+      </section>
+
+      <section class="screen opening" id="opening" data-screen>
+        <div class="opening-slide">
+          <p class="tiny">one month chapter</p>
+          <h1>happy 1 month with you hia</h1>
+          <div class="love-row" aria-label="Love decoration">
+            <span><i class="mini-heart" aria-hidden="true">&hearts;</i>love</span>
+            <span><i class="mini-heart" aria-hidden="true">&hearts;</i>love</span>
+            <span><i class="mini-heart" aria-hidden="true">&hearts;</i>love</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen story" id="story" data-screen>
+        <div class="song-panel">
+          <p class="tiny">our soundtrack</p>
+          <h2>playing the song for this little universe</h2>
+          <button class="neon-control" id="musicButton" type="button">pause song</button>
+        </div>
+
+        <div class="letter-panel">
+          <p class="tiny">letter</p>
+          <h2>for you</h2>
+          <p class="typed" id="typedLetter"></p>
+          <button class="next-button" id="momentButton" type="button">next to moment</button>
+        </div>
+      </section>
+
+      <section class="screen moments" id="moments" data-screen>
+        <div class="video-section">
+          <p class="tiny">video player</p>
+          <h2>our moment</h2>
+          <video controls playsinline preload="metadata">
+            <source src="assets/0525.mp4" type="video/mp4" />
+          </video>
+          <p class="hint">Kita rekam moment dan kenangan kita sedikit dsini.</p>
+        </div>
+
+        <div class="album-section">
+          <p class="tiny">cute album</p>
+          <h2>four tiny memories</h2>
+          <div class="album-grid">
+            <figure>
+              <img src="assets/1124000019577513459.jpg" alt="Moment photo 1" />
+              <figcaption>first</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/447615650489760902.jpg" alt="Moment photo 2" />
+              <figcaption>soft</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/421227371419545514.jpg" alt="Moment photo 3" />
+              <figcaption>sweet</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/927249010799079176.jpg" alt="Moment photo 4" />
+              <figcaption>home</figcaption>
+            </figure>
+          </div>
+          <button class="next-button" id="lastButton" type="button">last</button>
+        </div>
+      </section>
+
+      <section class="screen finale" id="finale" data-screen>
+        <div class="final-message">
+          <p class="tiny">the last slide</p>
+          <h2>thank you for being my home</h2>
+          <div class="heart" aria-hidden="true">&hearts;</div>
+        </div>
+      </section>
+    </main>
+
+    <audio id="song" loop preload="auto">
+      <source src="assets/ytmp3free.cc_james-arthur-falling-like-the-stars-audio-youtubemp3free.org.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script src="script.js?v=2"></script>
+  </body>
+</html>
